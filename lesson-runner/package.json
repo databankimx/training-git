@@ -17,6 +17,6 @@
     "markdown-it": "^14.1.0"
   },
   "devDependencies": {
-    "electron": "45.2.3"
+    "electron": "45.5.0"
   }
 }
